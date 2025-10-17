@@ -9,58 +9,37 @@ TO DO
 > * okvirno određeno tko će biti zadužen za koju funkciju na projektu
 > * odabir voditelja tima 
 > * odabir glavnog načina komunikacije (Whatsapp) i formiranje grupe
-2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
 
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
 
-# Tablica aktivnosti
-
-_**Kontinuirano osvježavanje**_
-
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
+| Tablica aktivnosti | Članovi - broj sati |
+| :-------------------------------------| :-----------------------------------------------|              
+| Upravljanje projektom | 
+| Opis projektnog zadatka |
+| Funkcionalni zahtjevi |
+| Opis pojedinih obrazaca |
+| Dijagram obrazaca |
+| Sekvencijski dijagrami |
+| Opis ostalih zahtjeva |
+| Arhitektura i dizajn sustava |
+| Baza podataka | 
+| Dijagram razreda | 
+| Dijagram stanja | 
+| Dijagram aktivnosti |
+| Dijagram komponenti | 
+| Korištene tehnologije i alati |
+| Ispitivanje programskog rješenja |
+| Dijagram razmještaja |
+| Upute za puštanje u pogon |
+| Dnevnik sastajanja |
+| Zaključak i budući rad |
+| Popis literature | 
+| izrada baze podataka |
+| spajanje s bazom podataka | 
+| izrada prezentacije |
 
 
-# Dijagram pregleda promjena 
-
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
