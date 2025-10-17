@@ -4,7 +4,17 @@
 # DanceArena
 
 ##### Tim: <TG14.2>
-##### Ime tima
+##### UnderDogs
+# Članovi tima 
+| Članovi          | Uloge            |
+| :-------------   | :--------------- |
+| Filip Fabijanec  | Backend          |
+| Josip Petričević | Frontend         |
+| Vito Cindor      | Frontend         |
+| Marija Jurić     | Frontend         |
+| Martin Tomišić   | Database         |
+| David Premuš     | Backend          |
+| Ivona Gašparić   | Backend          |
 
 ##### Nastavnik: Vlado Sruk
 
