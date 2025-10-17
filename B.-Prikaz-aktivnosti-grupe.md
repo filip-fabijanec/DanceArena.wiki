@@ -1,6 +1,4 @@
-TO DO 
-
-#Dnevnik sastajanja
+# Dnevnik sastajanja
 1. sastanak
 * Datum: 8. listopada 2025.
 * Prisustvovali: F. Fabijanec, M. Jurić, V. Cindori, M. Tomišić, J. Petričević, D. Premuš, I. Gašparić
