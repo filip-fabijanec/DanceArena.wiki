@@ -5,7 +5,7 @@
 
 ##### Tim: <TG14.2>
 ##### UnderDogs
-# Članovi tima 
+
 | Članovi          | Uloge            |
 | :-------------   | :--------------- |
 | Filip Fabijanec  | Backend          |
