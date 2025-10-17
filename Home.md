@@ -4,7 +4,7 @@
 # DanceArena
 
 ##### Tim: <TG14.2>
-##### UnderDogs
+##### Ime tima: UnderDogs
 
 | Članovi          | Uloge            |
 | :-------------   | :--------------- |
