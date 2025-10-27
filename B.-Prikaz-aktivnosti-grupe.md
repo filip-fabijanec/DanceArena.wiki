@@ -8,6 +8,14 @@
 > * odabir voditelja tima 
 > * odabir glavnog načina komunikacije (Whatsapp) i formiranje grupe
 
+2. sastanak
+* Datum: 22. listopada 2025.
+* Prisustvovali: F. Fabijanec, M. Jurić, V. Cindori, M. Tomišić, J. Petričević, D. Premuš, I. Gašparić
+* Teme sastanka:
+> * uređivanje dotadašnje dokumentacije
+> * pregled napretka stranice
+> * raspodjela zadataka na području dokumentacije
+
 
 # Plan rada
 
