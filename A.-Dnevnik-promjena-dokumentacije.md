@@ -2,6 +2,6 @@
 | ---- |:------------------------------------------------------------------------------ |:------------------------------------- |:---------- |
 |  0.1 | Napravljen predložak  |Marija Jurić| 15.10.2025 |
 |  0.2 | Uređene stranice "Opis projektnog zadatka" i "Analiza zahtjeva", ažuriran dnevnik rada  | Ivona Gašparić | 17.10.2025.|
-|      |                       |         |            |
+|  0.3 |   Uređena stranica                    | Ivona Gašparić i David Premuš        |      27.10.2025.      |
 
 
