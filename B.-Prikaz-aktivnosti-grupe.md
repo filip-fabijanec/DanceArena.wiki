@@ -16,6 +16,14 @@
 > * pregled napretka stranice
 > * raspodjela zadataka na području dokumentacije
 
+3. sastanak
+* Datum: 10. studenog 2025.
+* Prisustvovali: F. Fabijanec, M. Jurić, V. Cindori, M. Tomišić, J. Petričević, D. Premuš, I. Gašparić
+* Teme sastanka:
+> * pregled napretka stranice i međusobna diskusija stranice
+> * raspodjela poslova za izradu preostalih funkcionalnosti stranice
+> * raspodjela zadataka na području dokumentacije
+
 
 # Plan rada
 
