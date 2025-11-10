@@ -4,4 +4,4 @@
 |  0.2 | Uređene stranice "Opis projektnog zadatka" i "Analiza zahtjeva", ažuriran dnevnik rada  | Ivona Gašparić | 17.10.2025.|
 |  0.3 | Uređena stranica "Specifikacija zahtjeva sustava" | Ivona Gašparić i David Premuš   |      27.10.2025.      |
 |  0.4 | Uređene stranice "Analiza zahtjeva" i "Specifikacija zahtjeva sustava"| David Premuš | 28.10.2025.|
-
+|  0.5 | Uređena stranica "Arhitektura i dizajn sustava" | Ivona Gašparić i David Premuš | 10.11.2025. |
