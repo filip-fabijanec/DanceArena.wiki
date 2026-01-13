@@ -8,3 +8,4 @@
 |  0.6 | Uređena stranica "Arhitektura i dizajn sustava" | David Premuš | 12.11.2025. |
 |  0.7 | Uređena stranica "Arhitektura i dizajn sustava" | David Premuš | 13.01.2025. |
 |  0.8 | Uređena stranica "Tehnologija za implementaciju aplikacije" | Ivona Gašparić | 13.01.2025. |
+|  0.9 | Uređena stranica "Popis literature" | Ivona Gašparić | 13.01.2025. |
