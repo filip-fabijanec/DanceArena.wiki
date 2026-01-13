@@ -6,3 +6,4 @@
 |  0.4 | Uređene stranice "Analiza zahtjeva" i "Specifikacija zahtjeva sustava"| David Premuš | 28.10.2025.|
 |  0.5 | Uređena stranica "Arhitektura i dizajn sustava" | Ivona Gašparić i David Premuš | 10.11.2025. |
 |  0.6 | Uređena stranica "Arhitektura i dizajn sustava" | David Premuš | 12.11.2025. |
+|  0.7 | Uređena stranica "Arhitektura i dizajn sustava" | David Premuš | 13.01.2025. |
