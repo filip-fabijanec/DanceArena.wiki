@@ -6,7 +6,7 @@
 |  0.4 | Uređene stranice "Analiza zahtjeva" i "Specifikacija zahtjeva sustava"| David Premuš | 28.10.2025.|
 |  0.5 | Uređena stranica "Arhitektura i dizajn sustava" | Ivona Gašparić i David Premuš | 10.11.2025. |
 |  0.6 | Uređena stranica "Arhitektura i dizajn sustava" | David Premuš | 12.11.2025. |
-|  0.7 | Uređena stranica "Arhitektura i dizajn sustava" | David Premuš | 13.01.2025. |
-|  0.8 | Uređena stranica "Tehnologija za implementaciju aplikacije" | Ivona Gašparić | 13.01.2025. |
-|  0.9 | Uređena stranica "Popis literature" | Ivona Gašparić | 13.01.2025. |
-|  0.10 | Uređena stranica "Arhitektura komponenata i razmještaja" | David Premuš | 16.01.2025. |
+|  1.0 | Uređena stranica "Arhitektura i dizajn sustava" | David Premuš | 13.01.2025. |
+|  1.1 | Uređena stranica "Tehnologija za implementaciju aplikacije" | Ivona Gašparić | 13.01.2025. |
+|  1.2 | Uređena stranica "Popis literature" | Ivona Gašparić | 13.01.2025. |
+|  1.3 | Uređena stranica "Arhitektura komponenata i razmještaja" | David Premuš | 16.01.2025. |
