@@ -10,3 +10,4 @@
 |  1.1 | Uređena stranica "Tehnologija za implementaciju aplikacije" | Ivona Gašparić | 13.01.2025. |
 |  1.2 | Uređena stranica "Popis literature" | Ivona Gašparić | 13.01.2025. |
 |  1.3 | Uređena stranica "Arhitektura komponenata i razmještaja" | David Premuš | 16.01.2025. |
+|  1.4 | Uređene stranice "Specifikacija zahtjeva sustava" i "Arhitektura i dizajn sustava", ažuriran dnevnik rada | David Premuš | 21.01.2025. |
