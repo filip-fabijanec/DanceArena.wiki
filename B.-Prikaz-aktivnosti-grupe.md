@@ -37,27 +37,27 @@
 
 | Tablica aktivnosti | Članovi - broj sati |
 | :-------------------------------------| :-----------------------------------------------|              
-| Upravljanje projektom | 
-| Opis projektnog zadatka |
-| Funkcionalni zahtjevi |
-| Opis pojedinih obrazaca |
-| Dijagram obrazaca |
-| Sekvencijski dijagrami |
-| Opis ostalih zahtjeva |
-| Arhitektura i dizajn sustava |
-| Baza podataka | 
-| Dijagram razreda | 
-| Dijagram stanja | 
-| Dijagram aktivnosti |
-| Dijagram komponenti | 
-| Korištene tehnologije i alati |
-| Ispitivanje programskog rješenja |
-| Dijagram razmještaja |
-| Upute za puštanje u pogon |
-| Dnevnik sastajanja |
-| Zaključak i budući rad |
-| Popis literature | 
-| izrada baze podataka |
-| Spajanje s bazom podataka | 
-| Izrada prezentacije |
+| Upravljanje projektom                 | |
+| Opis projektnog zadatka               | |
+| Funkcionalni zahtjevi                 | Ivona Gašparić - |
+| Opis pojedinih obrazaca               | ivona Gašparić - 7 |
+| Dijagrami obrazaca                    | David Premuš - 8 |
+| Sekvencijski dijagrami                | David Premuš - 5 |
+| Opis ostalih zahtjeva                 | Ivona Gašparić - |
+| Arhitektura i dizajn sustava          | Ivona Gašparić - |
+| Baza podataka u dokumentaciji         | David Premuš - 2 |
+| Dijagram razreda                      | David Premuš - 4 |
+| Dijagram stanja                       | David Premuš - 4 |
+| Dijagram aktivnosti                   | David Premuš - 4 |
+| Dijagram komponenti                   | David Premuš - 4 |
+| Dijagram razmještaja                  | David Premuš - 4 |
+| Korištene tehnologije i alati         | Ivona Gašparić - |
+| Ispitivanje programskog rješenja      | |
+| Upute za puštanje u pogon             | |
+| Dnevnik sastajanja                    | Ivona Gašparić - 1, David Premuš - 0.5 |
+| Zaključak i budući rad                | Ivona Gašparić - |
+| Popis literature                      | Ivona Gašparić - |
+| Izrada prezentacije                   | Ivona Gašparić - 1, David Premuš - 0.5 |
+| Izrada baze podataka                  | |
+| Spajanje s bazom podataka             | |
 
