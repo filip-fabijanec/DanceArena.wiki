@@ -24,6 +24,14 @@
 > * raspodjela poslova za izradu preostalih funkcionalnosti stranice
 > * raspodjela zadataka na području dokumentacije
 
+4. sastanak
+* Datum: 14. siječnja 2026.
+* Prisustvovali: F. Fabijanec, M. Jurić, V. Cindori, M. Tomišić, J. Petričević, D. Premuš, I. Gašparić
+* Teme sastanka:
+> * pregled alfa verzije stranice i međusobna diskusija stranice
+> * raspodjela preostalih poslova za završetak implementiranja funkcionalnosti stranice
+> * raspodjela preostalih zadataka na području dokumentacije
+
 
 # Plan rada
 
@@ -50,15 +58,6 @@
 | Zaključak i budući rad |
 | Popis literature | 
 | izrada baze podataka |
-| spajanje s bazom podataka | 
-| izrada prezentacije |
-
-
-
-# Kjučni izazovi i rješenja
-
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
-
+| Spajanje s bazom podataka | 
+| Izrada prezentacije |
 
