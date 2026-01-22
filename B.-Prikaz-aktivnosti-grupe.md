@@ -57,7 +57,7 @@
 | Dnevnik sastajanja                    | Ivona Gašparić - 1, David Premuš - 0.5 |
 | Zaključak i budući rad                | Ivona Gašparić - |
 | Popis literature                      | Ivona Gašparić - |
-| Izrada prezentacije                   | Ivona Gašparić - 1, David Premuš - 0.5 |
+| Izrada prezentacije                   | Ivona Gašparić - 3, David Premuš - 1 |
 | Izrada baze podataka                  | |
 | Spajanje s bazom podataka             | |
 | Upravljanje prijavama                 | Marija Jurić - 6 |
