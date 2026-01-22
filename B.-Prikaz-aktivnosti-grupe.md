@@ -38,25 +38,25 @@
 | Tablica aktivnosti | Članovi - broj sati |
 | :-------------------------------------| :-----------------------------------------------|              
 | Upravljanje projektom                 | |
-| Opis projektnog zadatka               | |
-| Funkcionalni zahtjevi                 | Ivona Gašparić - |
+| Opis projektnog zadatka               | Ivona Gašparić - 3| 
+| Funkcionalni zahtjevi                 | Ivona Gašparić - 3|
 | Opis pojedinih obrazaca               | Ivona Gašparić - 7 |
 | Dijagrami obrazaca                    | David Premuš - 8 |
 | Sekvencijski dijagrami                | David Premuš - 5 |
-| Opis ostalih zahtjeva                 | Ivona Gašparić - |
-| Arhitektura i dizajn sustava          | Ivona Gašparić - |
+| Opis ostalih zahtjeva                 | Ivona Gašparić -3|
+| Arhitektura i dizajn sustava          | Ivona Gašparić - 3|
 | Baza podataka u dokumentaciji         | David Premuš - 2 |
 | Dijagram razreda                      | David Premuš - 4 |
 | Dijagram stanja                       | David Premuš - 4 |
 | Dijagram aktivnosti                   | David Premuš - 4 |
 | Dijagram komponenti                   | David Premuš - 4 |
 | Dijagram razmještaja                  | David Premuš - 4 |
-| Korištene tehnologije i alati         | Ivona Gašparić - |
-| Ispitivanje programskog rješenja      | |
+| Korištene tehnologije i alati         | Ivona Gašparić - 3|
+| Ispitivanje programskog rješenja      | Ivona Gašparić - 4|
 | Upute za puštanje u pogon             | Marija Jurić - 2 |
 | Dnevnik sastajanja                    | Ivona Gašparić - 1, David Premuš - 0.5 |
-| Zaključak i budući rad                | Ivona Gašparić - |
-| Popis literature                      | Ivona Gašparić - |
+| Zaključak i budući rad                | Ivona Gašparić - 1|
+| Popis literature                      | Ivona Gašparić - 1|
 | Izrada prezentacije                   | Ivona Gašparić - 3, David Premuš - 1 |
 | Izrada baze podataka                  | |
 | Spajanje s bazom podataka             | |
@@ -65,3 +65,4 @@
 | Generiranje PDF-a                     | Marija Jurić - 6 |
 | Preuzimanje PDF-a                     | Marija Jurić - 8 |
 | Grupiranje nastupa                    | Marija Jurić - 1 |
+| Izrada pdf-a dokumentacija                   | Marija Jurić - 1 i Ivona Gašparić - 1 |
