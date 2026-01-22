@@ -80,4 +80,5 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 | Grupiranje nastupa                    | Marija Jurić - 1 |
 | Izrada pdf-a dokumentacija            | Marija Jurić - 1 i Ivona Gašparić - 1 |
 | Pregled ocjena                        | Marija Jurić - 3 |
-| Flow stranice s dashboardima          | Josip Petričević - 12 |
+| Originalni flow stranice s dashboardima          | Josip Petričević - 12 |
+
