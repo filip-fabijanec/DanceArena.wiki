@@ -69,7 +69,7 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 | Izrada prezentacije                   | Ivona Gašparić - 3, David Premuš - 1 |
 | Izrada baze podataka                  | Martin Tomišić - 16|
 | Spajanje s bazom podataka             | Martin Tomišić - 4, Josip Petričević - 4|
-| Google Auth                           | Martin Tomišić - 8|
+| Google Auth                           | Martin Tomišić - 8, Josip Petričević - 8|
 | Stripe Pay                            | Martin Tomišić - 8|
 | Cloudfare Uploading                   | Martin Tomišić - 8|
 | Postavljanje Backenda                 | Martin Tomišić - 8|
@@ -84,3 +84,5 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 | Izgled i originalna funckionalnost organizatorima | Josip Petričević - 4 |
 | Razno razne promjene izgleda Landing Pagea, Logina te pojedinih dashboardova | Josip Petričević - 16 |
 | Slanje mailova i gubljene živaca radi istog | Josip Petričević - 12 |
+| Razno razni bug fixovi i refaktorizacija | Josip Petričević - 8 |
+| Organizacija discord poziva za grupni rad na stranici | Josip Petričević - 1 |
