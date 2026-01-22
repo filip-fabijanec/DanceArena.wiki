@@ -82,6 +82,7 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 | Izrada pdf-a dokumentacija            | Marija Jurić - 1 i Ivona Gašparić - 1 |
 | Pregled ocjena                        | Marija Jurić - 3 |
 | Članarine                             | Filip Fabijanec - 5|
+| Postavke administratora                             | Filip Fabijanec - 5|
 | Originalni flow stranice s dashboardima          | Josip Petričević - 12 |
 | Izgled i originalna funckionalnost organizatora i admina | Josip Petričević - 8 |
 | Sortiranje natjecanja po statusu u bazi | Josip Petričević - 4 |
