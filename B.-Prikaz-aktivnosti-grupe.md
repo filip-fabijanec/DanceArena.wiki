@@ -81,8 +81,9 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 | Izrada pdf-a dokumentacija            | Marija Jurić - 1 i Ivona Gašparić - 1 |
 | Pregled ocjena                        | Marija Jurić - 3 |
 | Originalni flow stranice s dashboardima          | Josip Petričević - 12 |
-| Izgled i originalna funckionalnost organizatorima | Josip Petričević - 4 |
+| Izgled i originalna funckionalnost organizatora i admina | Josip Petričević - 8 |
 | Razno razne promjene izgleda Landing Pagea, Logina te pojedinih dashboardova | Josip Petričević - 16 |
 | Slanje mailova i gubljene živaca radi istog | Josip Petričević - 12 |
 | Razno razni bug fixovi i refaktorizacija | Josip Petričević - 8 |
+| Izrada logoa u GIMP-u | Josip Petričević - 2 |
 | Organizacija discord poziva za grupni rad na stranici | Josip Petričević - 1 |
