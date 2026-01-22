@@ -33,6 +33,15 @@
 > * raspodjela preostalih zadataka na području dokumentacije
 
 
+5. sastanak
+*Datum: 14.siječnja 2026.
+* Prisustvovali: David Premuš i Ivona Gašparić
+* Teme sastanka: 
+> * provjera ispravnosti dokumentacije
+
+<br>
+Ovdje su popisane zapravo samo obavezne laboratorijske vježbe kojima smo prisustvovali, dok smo se zapravo gotovo svaki dan sastajali na Discordu i radili na implementaciji svih funkcionalnosti
+
 # Plan rada
 
 | Tablica aktivnosti | Članovi - broj sati |
@@ -52,7 +61,7 @@
 | Dijagram komponenti                   | David Premuš - 4 |
 | Dijagram razmještaja                  | David Premuš - 4 |
 | Korištene tehnologije i alati         | Ivona Gašparić - 3|
-| Ispitivanje programskog rješenja      | Ivona Gašparić - 4|
+| Ispitivanje programskog rješenja      | Ivona Gašparić - 6|
 | Upute za puštanje u pogon             | Marija Jurić - 2 |
 | Dnevnik sastajanja                    | Ivona Gašparić - 1, David Premuš - 0.5 |
 | Zaključak i budući rad                | Ivona Gašparić - 1|
