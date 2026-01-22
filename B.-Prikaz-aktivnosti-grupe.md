@@ -34,7 +34,7 @@
 
 
 5. sastanak
-*Datum: 14.siječnja 2026.
+* Datum: 14.siječnja 2026.
 * Prisustvovali: David Premuš i Ivona Gašparić
 * Teme sastanka: 
 > * provjera ispravnosti dokumentacije
