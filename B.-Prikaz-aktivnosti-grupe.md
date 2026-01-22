@@ -40,7 +40,7 @@
 | Upravljanje projektom                 | |
 | Opis projektnog zadatka               | |
 | Funkcionalni zahtjevi                 | Ivona Gašparić - |
-| Opis pojedinih obrazaca               | ivona Gašparić - 7 |
+| Opis pojedinih obrazaca               | Ivona Gašparić - 7 |
 | Dijagrami obrazaca                    | David Premuš - 8 |
 | Sekvencijski dijagrami                | David Premuš - 5 |
 | Opis ostalih zahtjeva                 | Ivona Gašparić - |
