@@ -68,7 +68,7 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 | Popis literature                      | Ivona Gašparić - 1|
 | Izrada prezentacije                   | Ivona Gašparić - 3, David Premuš - 1 |
 | Izrada baze podataka                  | Martin Tomišić - 16|
-| Spajanje s bazom podataka             | Martin Tomišić - 4|
+| Spajanje s bazom podataka             | Martin Tomišić - 4, Josip Petričević - 4|
 | Google Auth                           | Martin Tomišić - 8|
 | Stripe Pay                            | Martin Tomišić - 8|
 | Cloudfare Uploading                   | Martin Tomišić - 8|
@@ -81,4 +81,5 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 | Izrada pdf-a dokumentacija            | Marija Jurić - 1 i Ivona Gašparić - 1 |
 | Pregled ocjena                        | Marija Jurić - 3 |
 | Originalni flow stranice s dashboardima          | Josip Petričević - 12 |
-
+| Izgled i originalna funckionalnost organizatorima | Josip Petričević - 4 |
+| Razno razne promjene izgleda Landing Pagea, Logina te pojedinih dashboardova | Josip Petričević - 16 |
