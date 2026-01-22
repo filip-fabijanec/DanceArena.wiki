@@ -53,7 +53,7 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 | Dijagrami obrazaca                    | David Premuš - 8 |
 | Sekvencijski dijagrami                | David Premuš - 5 |
 | Opis ostalih zahtjeva                 | Ivona Gašparić -3|
-| Arhitektura i dizajn sustava          | Ivona Gašparić - 3|
+| Arhitektura i dizajn sustava          | Ivona Gašparić - 4|
 | Baza podataka u dokumentaciji         | David Premuš - 2 |
 | Dijagram razreda                      | David Premuš - 4 |
 | Dijagram stanja                       | David Premuš - 4 |
