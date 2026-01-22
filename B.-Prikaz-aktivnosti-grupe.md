@@ -74,4 +74,5 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 | Generiranje PDF-a                     | Marija Jurić - 6 |
 | Preuzimanje PDF-a                     | Marija Jurić - 8 |
 | Grupiranje nastupa                    | Marija Jurić - 1 |
-| Izrada pdf-a dokumentacija                   | Marija Jurić - 1 i Ivona Gašparić - 1 |
+| Izrada pdf-a dokumentacija            | Marija Jurić - 1 i Ivona Gašparić - 1 |
+| Pregled ocjena                        | Marija Jurić - 3 |
