@@ -40,7 +40,7 @@
 > * provjera ispravnosti dokumentacije
 
 <br>
-Ovdje su popisane zapravo samo obavezne laboratorijske vježbe kojima smo prisustvovali, dok smo se zapravo gotovo svaki dan sastajali na Discordu i radili na implementaciji svih funkcionalnosti
+Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo prisustvovali, dok smo se zapravo gotovo svaki dan sastajali na Discordu i radili na implementaciji svih funkcionalnosti
 
 # Plan rada
 
