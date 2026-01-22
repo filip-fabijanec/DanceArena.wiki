@@ -82,6 +82,7 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 | Pregled ocjena                        | Marija Jurić - 3 |
 | Originalni flow stranice s dashboardima          | Josip Petričević - 12 |
 | Izgled i originalna funckionalnost organizatora i admina | Josip Petričević - 8 |
+| Sortiranje natjecanja po statusu u bazi | Josip Petričević - 4 |
 | Razno razne promjene izgleda Landing Pagea, Logina te pojedinih dashboardova | Josip Petričević - 16 |
 | Slanje mailova i gubljene živaca radi istog | Josip Petričević - 12 |
 | Razno razni bug fixovi i refaktorizacija | Josip Petričević - 8 |
