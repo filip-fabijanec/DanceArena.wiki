@@ -53,11 +53,15 @@
 | Dijagram razmještaja                  | David Premuš - 4 |
 | Korištene tehnologije i alati         | Ivona Gašparić - |
 | Ispitivanje programskog rješenja      | |
-| Upute za puštanje u pogon             | |
+| Upute za puštanje u pogon             | Marija Jurić - 2 |
 | Dnevnik sastajanja                    | Ivona Gašparić - 1, David Premuš - 0.5 |
 | Zaključak i budući rad                | Ivona Gašparić - |
 | Popis literature                      | Ivona Gašparić - |
 | Izrada prezentacije                   | Ivona Gašparić - 1, David Premuš - 0.5 |
 | Izrada baze podataka                  | |
 | Spajanje s bazom podataka             | |
-
+| Upravljanje prijavama                 | Marija Jurić - 6 |
+| Zaključavanje prijava                 | Marija Jurić - 6 |
+| Generiranje PDF-a                     | Marija Jurić - 6 |
+| Preuzimanje PDF-a                     | Marija Jurić - 8 |
+| Grupiranje nastupa                    | Marija Jurić - 1 |
