@@ -12,3 +12,4 @@
 |  1.3 | Uređena stranica "Arhitektura komponenata i razmještaja" | David Premuš | 16.01.2026. |
 |  1.4 | Uređene stranice "Specifikacija zahtjeva sustava" i "Arhitektura i dizajn sustava", ažuriran dnevnik rada | David Premuš | 21.01.2026. |
 |  1.5 | Uređena stranica "Ispitivanje programskog rješenja" | Ivona Gašparić | 22.01.2026. |
+|  1.6 | Uređena stranica "Zaključak i budući rad" | Ivona Gašparić | 22.01.2026. |
