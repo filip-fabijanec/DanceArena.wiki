@@ -67,8 +67,12 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 | Zaključak i budući rad                | Ivona Gašparić - 1|
 | Popis literature                      | Ivona Gašparić - 1|
 | Izrada prezentacije                   | Ivona Gašparić - 3, David Premuš - 1 |
-| Izrada baze podataka                  | |
-| Spajanje s bazom podataka             | |
+| Izrada baze podataka                  | Martin Tomišić - 8|
+| Spajanje s bazom podataka             | Martin Tomišić - 2|
+| Google Auth                           | Martin Tomišić - 4|
+| Stripe Pay                            | Martin Tomišić - 4|
+| Cloudfare Uploading                   | Martin Tomišić - 4|
+| Postavljanje Backenda                 | Martin Tomišić - 4|
 | Upravljanje prijavama                 | Marija Jurić - 6 |
 | Zaključavanje prijava                 | Marija Jurić - 6 |
 | Generiranje PDF-a                     | Marija Jurić - 6 |
