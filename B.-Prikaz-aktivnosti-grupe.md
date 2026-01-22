@@ -46,7 +46,7 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 
 | Tablica aktivnosti | Članovi - broj sati |
 | :-------------------------------------| :-----------------------------------------------|              
-| Upravljanje projektom                 | |
+| Upravljanje projektom                 | Filip Fabijanec - 20|
 | Opis projektnog zadatka               | Ivona Gašparić - 3| 
 | Funkcionalni zahtjevi                 | Ivona Gašparić - 3|
 | Opis pojedinih obrazaca               | Ivona Gašparić - 7 |
