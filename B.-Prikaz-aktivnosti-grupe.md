@@ -47,6 +47,7 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 | Tablica aktivnosti | Članovi - broj sati |
 | :-------------------------------------| :-----------------------------------------------|              
 | Upravljanje projektom                 | Filip Fabijanec - 20|
+| Deployment projekta                   | Filip Fabijanec - 15|
 | Opis projektnog zadatka               | Ivona Gašparić - 3| 
 | Funkcionalni zahtjevi                 | Ivona Gašparić - 3|
 | Opis pojedinih obrazaca               | Ivona Gašparić - 7 |
@@ -80,6 +81,7 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 | Grupiranje nastupa                    | Marija Jurić - 1 |
 | Izrada pdf-a dokumentacija            | Marija Jurić - 1 i Ivona Gašparić - 1 |
 | Pregled ocjena                        | Marija Jurić - 3 |
+| Clanarine                             | Filip Fabijanec - 5|
 | Originalni flow stranice s dashboardima          | Josip Petričević - 12 |
 | Izgled i originalna funckionalnost organizatora i admina | Josip Petričević - 8 |
 | Sortiranje natjecanja po statusu u bazi | Josip Petričević - 4 |
