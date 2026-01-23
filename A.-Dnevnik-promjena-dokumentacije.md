@@ -15,3 +15,4 @@
 |  1.6 | Uređena stranica "Zaključak i budući rad" | Ivona Gašparić | 22.01.2026. |
 |  1.7 | Uređena stranica "Dnevnik rada" | Ivona Gašparić | 22.01.2026. |
 |  1.8 | Uređena stranica "Upute za puštanje u pogon" | Marija Jurić  i Ivona Gašparić| 23.01.2026. |
+|  1.9 | Uređena stranica "Testiranje sustava" | Ivona Gašparić | 23.01.2026. |
