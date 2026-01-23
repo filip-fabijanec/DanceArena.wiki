@@ -92,7 +92,7 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 | Izrada logoa u GIMP-u | Josip Petričević - 2 |
 | Organizacija discord poziva za grupni rad na stranici | Josip Petričević - 1 |
 |Implementacija sudaca| Vito Cindori - 6|
-|Uređivanje sudaca| Vito Cindori - 5| 
+|Uređivanje sudaca| Vito Cindori - 7| 
 |Naslovna stranica| Vito Cindori -6|
-|Pregled Natjecanja| Vito Cindori - 6|
-|quality assurance|Josip Petričević, Vito Cindori - 3|
+|Pregled natjecanja| Vito Cindori - 7|
+|Quality Assurance|Josip Petričević, Vito Cindori - 3|
