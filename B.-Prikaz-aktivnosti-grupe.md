@@ -95,4 +95,4 @@ Ovdje su popisane zapravo samo obavezne laboratorijske vježbe na kojima smo pri
 |Uređivanje sudaca| Vito Cindori - 7| 
 |Naslovna stranica| Vito Cindori -6|
 |Pregled natjecanja| Vito Cindori - 7|
-|Quality Assurance|Josip Petričević, Vito Cindori - 3|
+|Quality Assurance|Josip Petričević, Vito Cindori, Filip Fabijanec - 6 |
